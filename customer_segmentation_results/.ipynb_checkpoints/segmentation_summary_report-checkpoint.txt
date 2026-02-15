@@ -1,0 +1,8 @@
+CUSTOMER SEGMENTATION ANALYSIS REPORT
+==================================================
+
+Dataset: 2205 customers, 39 original features
+Optimal Clusters: 2
+Features Used: 59
+
+SEGMENT SUMMARY:
